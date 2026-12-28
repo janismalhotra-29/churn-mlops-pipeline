@@ -9,6 +9,7 @@ __pycache__/
 # MLflow Tracking Data
 mlruns/
 mlruns.db
+mlflow.db
 
 # Model Binary Artifacts
 *.pkl
